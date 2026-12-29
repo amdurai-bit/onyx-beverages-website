@@ -60,7 +60,8 @@ const en = {
     whatsapp: 'WhatsApp',
     email: 'Email',
     address: 'Address',
-    map: 'Find us on the map',
+    map: 'Open in Google Maps',
+    mapTitle: 'Map showing where Onyx Beverages is',
   },
 }
 
@@ -124,7 +125,8 @@ const ta: Dictionary = {
     whatsapp: 'WhatsApp',
     email: 'மின்னஞ்சல்',
     address: 'முகவரி',
-    map: 'வரைபடத்தில் பார்க்க',
+    map: 'Google Maps-இல் திறக்க',
+    mapTitle: 'ஓனிக்ஸ் பெவரேஜஸ் இருக்கும் இடத்தைக் காட்டும் வரைபடம்',
   },
 }
 

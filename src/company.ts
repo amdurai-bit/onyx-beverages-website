@@ -31,6 +31,11 @@ export const company = {
   place: { en: 'Bungalow Surandai', ta: 'பங்களா சுரண்டை' } satisfies Text,
   state: { en: 'Tamil Nadu 627859', ta: 'தமிழ்நாடு 627859' } satisfies Text,
 
+  /** The Google Maps "Share" link of the business. */
+  mapLink: 'https://maps.app.goo.gl/APRMTHp5QEk537Xd8',
+  /** What to search for in the map on the page: the name and address on Google Maps. */
+  mapPlace: 'Onyx Foods And Beverages, XC8R+2PF, Bungalow Surandai, Tamil Nadu 627859',
+
   /** Digits only, with country code. The first number is shown first. */
   phones: ['918807290169', '917200090169'],
   /** The number that receives WhatsApp and SMS orders. */

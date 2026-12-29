@@ -13,7 +13,7 @@ A single-page website in Tamil and English, built with React, TypeScript (TSX) a
 
 ## Change the details
 
-- `src/company.ts`: phone numbers, WhatsApp number, email, FSSAI licence number and the product list.
+- `src/company.ts`: phone numbers, WhatsApp number, email, FSSAI licence number, map location and the product list.
 - `src/i18n.ts`: all other wording in English and Tamil.
 - `src/assets`: the product photos. To add a product, put its photo here and add it to the list in `src/company.ts`.
 
