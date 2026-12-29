@@ -2,9 +2,8 @@ import { company } from '../company'
 import { dictionaries, type Lang } from '../i18n'
 import { formatPhone } from '../lib/order'
 
-const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  `${company.place.en}, ${company.state.en}`,
-)}`
+const mapEmbed = (lang: Lang) =>
+  `https://www.google.com/maps?${new URLSearchParams({ q: company.mapPlace, z: '15', hl: lang, output: 'embed' })}`
 
 export function Contact({ lang }: { lang: Lang }) {
   const t = dictionaries[lang].contact
@@ -36,9 +35,17 @@ export function Contact({ lang }: { lang: Lang }) {
           <dt>{t.address}</dt>
           <dd className="big">{company.place[lang]}</dd>
           <dd>{company.state[lang]}</dd>
-          <dd><a href={mapLink} target="_blank" rel="noopener noreferrer">{t.map}</a></dd>
+          <dd><a className="button dark" href={company.mapLink} target="_blank" rel="noopener noreferrer">{t.map}</a></dd>
         </div>
       </dl>
+      <iframe
+        key={lang}
+        className="map"
+        src={mapEmbed(lang)}
+        title={t.mapTitle}
+        loading="lazy"
+        allowFullScreen
+      />
     </section>
   )
 }
